@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">SmartPredict</string>
+    <string name="title_activity_main">SmartPredict</string>
+    <string name="package_name">com.smartpredict.app</string>
+    <string name="custom_url_scheme">com.smartpredict.app</string>
+</resources>
